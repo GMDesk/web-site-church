@@ -1,0 +1,15 @@
+tu vas retravaller le template car celui ci est oriente entreprise : 
+1 refait le hero
+2 après la section hero, fais un section de bienvenue avec un message d'un verset biblique
+3 après une section notre programme de semaine avec des belle card
+4 une section , a droite un petit message, et au gauche une vidéo venant de youtube
+5 un call to action : integret un groupe de priére
+6 laisse parlé ton imagination
+7 en fin un footer propre et moins sature, digne d'une église 
+
+Mot de passe planethost : NOEDEG2@6@
+
+hebergement : 80$
+nom de demaine : 20$
+
+<img fetchpriority="high" width="1024" height="254" src="https://egliselacompassion.org/wp-content/uploads/2025/01/LA-COMPASSION-1024x254-1-2.png" class="attachment-full size-full wp-image-293" alt="" srcset="https://egliselacompassion.org/wp-content/uploads/2025/01/LA-COMPASSION-1024x254-1-2.png 1024w, https://egliselacompassion.org/wp-content/uploads/2025/01/LA-COMPASSION-1024x254-1-2-300x74.png 300w, https://egliselacompassion.org/wp-content/uploads/2025/01/LA-COMPASSION-1024x254-1-2-768x191.png 768w" sizes="(max-width: 1024px) 100vw, 1024px">

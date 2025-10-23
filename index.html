@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Accueil - Assemblée de Saints</title>
+  <meta name="description" content="Site officiel de l’Assemblée de Saints – une communauté chrétienne accueillante à votre service. Découvrez nos cultes, ministères, événements et messages.">
+  <meta name="keywords" content="église, Assemblée de Saints, culte, prière, évangile, ministères, événements, prédications">
+
+  <!-- Favicons -->
+  <link href="assets/img/pic/logo.jpg" rel="icon">
+  <!-- <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">  -->
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <style>
+    /*--------------------------------------------------------------
+# About Section
+--------------------------------------------------------------*/
+.about .content h3 {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.about .content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about .content ul li {
+  padding: 10px 0 0 0;
+  display: flex;
+}
+
+.about .content ul i {
+  color: var(--acceny-color);
+  margin-right: 0.5rem;
+  line-height: 1.2;
+  font-size: 1.25rem;
+}
+
+.about .content p:last-child {
+  margin-bottom: 0;
+}
+
+.about .pulsating-play-btn {
+  position: absolute;
+  left: calc(50% - 47px);
+  top: calc(50% - 47px);
+}
+.pulsating-play-btn {
+  position: absolute;
+  left: calc(50% - 47px);
+  top: calc(50% - 47px);
+}
+
+/*--------------------------------------------------------------
+# Events Section
+--------------------------------------------------------------*/
+.events {
+  --default-color: #ffffff;
+  --background-color: #000000;
+  --heading-color: #ffffff;
+  padding: 80px 0;
+  position: relative;
+}
+
+.events .slider-bg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.events:before {
+  content: "";
+  background-color: color-mix(in srgb, var(--background-color), transparent 30%);
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.events .section-title h2 {
+  color: #ffffff;
+}
+
+.events .container {
+  position: relative;
+  z-index: 3;
+}
+
+.events .event-item h3 {
+  font-weight: 700;
+  font-size: 30px;
+}
+
+.events .event-item .price {
+  font-size: 26px;
+  font-family: var(--default-font);
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.events .event-item .price span {
+  border-bottom: 2px solid var(--accent-color);
+}
+
+.events .event-item ul {
+  list-style: none;
+  padding: 0;
+}
+
+.events .event-item ul li {
+  padding-bottom: 10px;
+}
+
+.events .event-item ul i {
+  font-size: 20px;
+  padding-right: 4px;
+  color: var(--accent-color);
+}
+
+.events .event-item p:last-child {
+  margin-bottom: 0;
+}
+
+.events .swiper-wrapper {
+  height: auto;
+}
+
+.events .swiper-pagination {
+  margin-top: 30px;
+  position: relative;
+}
+
+.events .swiper-pagination .swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  background-color: color-mix(in srgb, var(--default-color), transparent 70%);
+  opacity: 1;
+}
+
+.events .swiper-pagination .swiper-pagination-bullet-active {
+  background-color: var(--accent-color);
+}
+
+/*--------------------------------------------------------------
+# Gallery Section
+--------------------------------------------------------------*/
+.gallery .gallery-item {
+  overflow: hidden;
+  border-right: 3px solid var(--background-color);
+  border-bottom: 3px solid var(--background-color);
+}
+
+.gallery .gallery-item img {
+  transition: all ease-in-out 0.4s;
+}
+
+.gallery .gallery-item:hover img {
+  transform: scale(1.1);
+}
+  </style>
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <img src="assets/img/pic/logo.jpg" alt="">
+        <h1 class="sitename">Assemblée de Saints</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Accueil</a></li>
+          <li><a href="about.html">A propos</a></li>
+          <li><a href="programme.html">Programme</a></li>
+          <li><a href="live.html">Live TV</a></li>
+          <li><a href="ministre.html">Ministres</a></li>
+          <li><a href="faire-un-don.html">Faire un don</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-social-links">
+        <a href="https://www.youtube.com/@jephtemukendi2216" class="twitter"><i class="bi bi-youtube"></i></a>
+        <a href="https://web.facebook.com/profile.php?id=100083386748777" class="facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+        <!-- <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a> -->
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background position-relative" style="background-image: url('assets/img/pic/as-bethanie1.jpg'); background-size: cover; background-position: center;">
+      <!-- Overlay -->
+      <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,0.5); z-index:1;"></div>
+      <div class="container py-5 position-relative" style="z-index:2;">
+        <div class="row align-items-center gy-4 py-lg-5">
+          <!-- Left: Text -->
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="50">
+            <h1 class="display-5 fw-bold text-white">Bienvenue à l’Assemblée de Saints de Bethanie</h1>
+            <p class="lead mt-3 text-white">Une église pour toute la famille. Aimer Dieu, grandir dans la foi et servir notre prochain.</p>
+            <div class="d-flex gap-3 flex-wrap mt-4">
+              <a href="live.html" class="btn-get-started">Live tv</a>
+              <a href="#features-tab-1" class="btn-get-started">Nos programmes</a>
+            </div>
+          </div>
+          <!-- Right: Carousel -->
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+            <div class="rounded-4 overflow-hidden shadow-lg">
+              <div class="swiper hero-slider init-swiper">
+                <script type="application/json" class="swiper-config">
+                  {
+                    "loop": true,
+                    "speed": 700,
+                    "autoplay": { "delay": 4000 },
+                    "slidesPerView": 1,
+                    "spaceBetween": 0,
+                    "pagination": { "el": ".swiper-pagination", "clickable": true },
+                    "effect": "fade",
+                    "fadeEffect": { "crossFade": true }
+                  }
+                </script>
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img src="assets/img/pic/as-bethanie1.jpg" class="img-fluid w-100" alt="Louange et adoration">
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="assets/img/pic/as-bethanie7.jpg" class="img-fluid w-100" alt="Accueil chaleureux">
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="assets/img/pic/as-bethanie3.jpg" class="img-fluid w-100" alt="Moments de prière">
+                  </div>
+                </div>
+                <div class="swiper-pagination"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section light-background">
+
+      <div class="container">
+
+        <div class="row gy-4">
+          <div class="col-lg-6 position-relative align-self-start" data-aos="fade-up" data-aos-delay="100">
+            <img src="assets/img/about.jpg" class="img-fluid" alt="">      
+              <a href="https://www.youtube.com/watch?v=4Am6mNirk3E" class="glightbox pulsating-play-btn"></a>
+          </div>
+          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="200">
+            <h3>A propos de l'assemblee des saints</h3>
+            <p class="fst-italic">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+              magna aliqua.
+            </p>
+            <ul>
+              <li><i class="bi bi-check2-all"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>Duis aute irure dolor in reprehenderit in voluptate velit.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</span></li>
+            </ul>
+            <p>
+              Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+              velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident
+            </p>
+            <a href="#" class="btn btn-outline-danger">En savoir plus</a>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+
+    <!-- Programme de la semaine -->
+    <section id="programme" class="section position-relative">
+      <div class="soft-bg"></div>
+      <div class="container" data-aos="fade-up">
+        <div class="section-title text-center">
+          <span class="badge bg-danger-subtle text-danger">Rendez-vous</span>
+          <h2>Notre programme</h2>
+          <p>Rejoignez-nous chaque semaine pour des moments de louange, d'enseignement biblique et de prière. Que vous soyez en quête de croissance spirituelle ou simplement d'un accueil chaleureux, nos rencontres sont ouvertes à toutes les générations. Consultez les horaires ci‑dessous et venez partager la foi et la fraternité avec nous.</p>
+        </div>
+        <div class="row gy-4">
+          <div class="col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="card program-card h-100 shadow-sm">
+              <div class="card-body">
+                <div class="d-flex align-items-center mb-2"><i class="bi bi-sun program-icon me-2"></i><span class="program-day">Lundi</span></div>
+                <h5 class="card-title mb-1">Intercession</h5>
+                <h5>18h00 - 19h00</h5>
+                <br><br>
+                <h5 class="card-title">Veille de prière</h5>
+                <h5>A partir de 22h00</h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="150">
+            <div class="card program-card h-100 shadow-sm">
+              <div class="card-body">
+                <div class="d-flex align-items-center mb-2"><i class="bi bi-cloud-moon program-icon me-2"></i><span class="program-day">Mardi</span></div>
+                <h5 class="card-title mb-1">Culte & enseignement</h5>
+                <h5 class="card-text">17h00 - 19h30</h5>
+                 <br><br>
+                <h5 class="card-title">Veille de prière</h5>
+                <h5>A partir de 22h00</h5>
+              </div>
+            </div>
+          </div>
+          <!-- <div class="col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="card program-card h-100 shadow-sm">
+              <div class="card-body">
+                <div class="d-flex align-items-center mb-2"><i class="bi bi-people program-icon me-2"></i><span class="program-day">Mercredi</span></div>
+                <h5 class="card-title mb-1">Groupes de maison</h5>
+                <p class="card-text">Partage et prière en petits groupes.</p>
+              </div>
+            </div>
+          </div> -->
+          <div class="col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="250">
+            <div class="card program-card h-100 shadow-sm">
+              <div class="card-body">
+                <div class="d-flex align-items-center mb-2"><i class="bi bi-journal-text program-icon me-2"></i><span class="program-day">Jeudi</span></div>
+                <h5 class="card-title mb-1">Culte & enseignement</h5>
+                <h5 class="card-text">17h00 - 19h30</h5>
+                <p class="card-text">Louange, prédication, Sainte Cène et temps fraternel.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+            <div class="card program-card h-100 shadow-sm">
+              <div class="card-body">
+                <div class="d-flex align-items-center mb-2"><i class="bi bi-lightning-charge program-icon me-2"></i><span class="program-day">Vendredi</span></div>
+                <h5 class="card-title">Veille de prière</h5>
+                <h5>A partir de 22h00</h5>
+                <p class="card-text">Louange, prédication, Sainte Cène et temps fraternel.</p>
+              </div>
+            </div>
+          </div>
+          <!-- <div class="col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="350">
+            <div class="card program-card h-100 shadow-sm">
+              <div class="card-body">
+                <div class="d-flex align-items-center mb-2"><i class="bi bi-heart program-icon me-2"></i><span class="program-day">Samedi</span></div>
+                <h5 class="card-title mb-1">Solidarité</h5>
+                <p class="card-text">Actions au service de notre quartier.</p>
+              </div>
+            </div>
+          </div> -->
+
+           <div class="col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="card program-card h-100 shadow-sm">
+              <div class="card-body">
+                <div class="d-flex align-items-center mb-2"><i class="bi bi-sun program-icon me-2"></i><span class="program-day">Dimanche</span></div>
+                <h5 class="card-title mb-1">Culte</h5>
+                <h5>07h00 - 10h30</h5>
+                <p class="card-text">Louange, prédication, Sainte Cène et temps fraternel.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </section><!-- /Programme de la semaine -->
+
+     <!-- Events Section -->
+      
+    <section id="events" class="events section">
+
+      <div class="container section-title text-center">
+          <h2>Dernières prédications</h2>
+        </div>
+      
+
+      <img class="slider-bg" src="assets/img/pic/as-bethanie1.jpg" alt="" data-aos="fade-in">
+      
+
+      <div class="container">
+
+        <div class="swiper init-swiper" data-aos="fade-up" data-aos-delay="100">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="row gy-4 event-item">
+                <div class="col-lg-6 position-relative align-self-start">
+                  
+                  <img src="assets/img/predi/pasteur.jpg" class="img-fluid" alt="">
+                  <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox pulsating-play-btn"></a>
+
+                </div>
+                <div class="col-lg-6 pt-4 pt-lg-0 content">
+                  <h3>La fraternité</h3>
+                  <p class="fst-italic">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                    magna aliqua.
+                  </p>
+                  <p>
+                    Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                    velit esse cillum dolore eu fugiat nulla pariatur
+                  </p>
+                </div>
+              </div>
+            </div><!-- End Slider item -->
+
+            <div class="swiper-slide">
+              <div class="row gy-4 event-item">
+                <div class="col-lg-6 position-relative align-self-start">
+                  <img src="assets/img/predi/docteur-pitchou.jpg" class="img-fluid" alt="">
+                  <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox pulsating-play-btn"></a>
+                </div>
+                <div class="col-lg-6 pt-4 pt-lg-0 content">
+                  <h3>Enseignement sur la Bible</h3>
+                  <p class="fst-italic">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                    magna aliqua.
+                  </p>
+                  <p>
+                    Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                    velit esse cillum dolore eu fugiat nulla pariatur
+                  </p>
+                </div>
+              </div>
+            </div><!-- End Slider item -->
+
+            <div class="swiper-slide">
+              <div class="row gy-4 event-item">
+                <div class="col-lg-6 position-relative align-self-start">
+                  <img src="assets/img/predi/docteur.jpg" class="img-fluid" alt="">
+                  <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox pulsating-play-btn"></a>
+                </div>
+                <div class="col-lg-6 pt-4 pt-lg-0 content">
+                  <h3>Etude sur les dons</h3>
+                  
+                  <p class="fst-italic">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                    magna aliqua.
+                  </p>
+                  <p>
+                    Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                    velit esse cillum dolore eu fugiat nulla pariatur
+                  </p>
+                </div>
+              </div>
+            </div><!-- End Slider item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Events Section -->
+
+    <!-- CTA Groupe de prière -->
+    <!-- <section id="cta-priere" class="section position-relative overflow-hidden" style="background: radial-gradient(1200px 500px at -10% -20%, rgba(42,75,141,0.35), transparent 60%), radial-gradient(1000px 400px at 110% -20%, rgba(42,75,141,0.25), transparent 60%), linear-gradient(90deg, rgba(24,48,84,1) 0%, rgba(38,79,135,1) 100%);">
+      <div class="container position-relative" data-aos="zoom-in">
+        <div class="row justify-content-center text-center text-white">
+          <div class="col-xl-9">
+            <div class="p-4 p-md-5 rounded-4" style="backdrop-filter: blur(6px); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.15);">
+               <span class="badge rounded-pill bg-light text-dark mb-3" style="opacity:.9;">Groupes de prière</span> 
+              <h2 class="mb-3 text-white">Intégrer un groupe de prière</h2>
+              <hr>
+              <p class="mb-4 text-white">Rejoignez une petite communauté qui prie, partage et s’encourage chaque semaine.</p>
+              <div class="row g-3 justify-content-center mb-4">
+                <div class="col-6 col-md-3">
+                  <div class="d-flex align-items-center justify-content-center gap-2">
+                    <i class="bi bi-people fs-4"></i>
+                    <span>Accueil fraternel</span>
+                  </div>
+                </div>
+                <div class="col-6 col-md-3">
+                  <div class="d-flex align-items-center justify-content-center gap-2">
+                    <i class="bi bi-heart fs-4"></i>
+                    <span>Écoute & soutien</span>
+                  </div>
+                </div>
+                <div class="col-6 col-md-3">
+                  <div class="d-flex align-items-center justify-content-center gap-2">
+                    <i class="bi bi-journal-text fs-4"></i>
+                    <span>Parole & partage</span>
+                  </div>
+                </div>
+                <div class="col-6 col-md-3">
+                  <div class="d-flex align-items-center justify-content-center gap-2">
+                    <i class="bi bi-clock fs-4"></i>
+                    <span>Chaque semaine</span>
+                  </div>
+                </div>
+              </div>
+              <div class="d-flex flex-wrap gap-3 justify-content-center">
+                <a href="contact.html" class="btn btn-light btn-lg">Je m’inscris</a>
+                <a href="#get-started" class="btn btn-outline-light btn-lg">Être rappelé</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>/CTA Groupe de prière -->
+ 
+
+     <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Galerie</h2>
+        <p>Quelques photos des cultes et autres moments marquants de la vie de l'église.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-0">
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/les-freres.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/les-freres.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/fr-exauce.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/fr-exauce.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/vue-ensemble.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/vue-ensemble.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/vue-ensemble1.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/vue-ensemble1.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/pasteur-jaures.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/pasteur-jaures.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/les-soeurs-en-blanc.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/les-soeurs-en-blanc.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/vue-ensemble2.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/vue-ensemble2.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/vue-ensemble3.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/vue-ensemble3.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Gallery Section -->
+
+    <!-- Testimonials Section -->
+    <!-- <section id="testimonials" class="testimonials section">
+
+       Section Title 
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Témoignages</h2>
+        <p>Des histoires de vie transformées par l’amour de Dieu</p>
+      </div> End Section Title 
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 1,
+                  "spaceBetween": 40
+                },
+                "1200": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 20
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-wrap">
+                <div class="testimonial-item">
+                  <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
+                  <h3>Saul Goodman</h3>
+                  <h4>Ceo &amp; Founder</h4>
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                </div>
+              </div>
+            </div> End testimonial item 
+
+            <div class="swiper-slide">
+              <div class="testimonial-wrap">
+                <div class="testimonial-item">
+                  <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
+                  <h3>Sara Wilsson</h3>
+                  <h4>Designer</h4>
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                </div>
+              </div>
+            </div> End testimonial item 
+
+            <div class="swiper-slide">
+              <div class="testimonial-wrap">
+                <div class="testimonial-item">
+                  <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
+                  <h3>Jena Karlis</h3>
+                  <h4>Store Owner</h4>
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                </div>
+              </div>
+            </div> End testimonial item 
+
+            <div class="swiper-slide">
+              <div class="testimonial-wrap">
+                <div class="testimonial-item">
+                  <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
+                  <h3>Matt Brandon</h3>
+                  <h4>Freelancer</h4>
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                </div>
+              </div>
+            </div> End testimonial item 
+
+            <div class="swiper-slide">
+              <div class="testimonial-wrap">
+                <div class="testimonial-item">
+                  <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
+                  <h3>John Larson</h3>
+                  <h4>Entrepreneur</h4>
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                </div>
+              </div>
+            </div> End testimonial item 
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section> 
+     /Testimonials Section -->
+
+    <!-- Recent Blog Posts Section -->
+    <section id="recent-blog-posts" class="recent-blog-posts section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Les enseignements</h2>
+        <p>Découvrez nos derniers enseignements pour approfondir et fortifier votre foi au quotidien.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-5">
+
+          <div class="col-xl-4 col-md-6">
+            <div class="post-item position-relative h-100" data-aos="fade-up" data-aos-delay="100">
+
+              <div class="post-img position-relative overflow-hidden">
+                <img src="assets/img/predi/docteur-pitchou.jpg" class="img-fluid" alt="">
+                <span class="post-date">12 décembre</span>
+              </div>
+
+              <div class="post-content d-flex flex-column">
+
+                <h3 class="post-title">Commenet lutter contre les désirs de la chére</h3>
+
+                <div class="meta d-flex align-items-center">
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-person"></i> <span class="ps-2">Fr Chinois</span>
+                  </div>
+                  <span class="px-3 text-black-50">/</span>
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-folder2"></i> <span class="ps-2">Jeunesse</span>
+                  </div>
+                </div>
+
+                <hr>
+
+                <a href="#" class="readmore stretched-link"><span>Lire plus</span><i class="bi bi-arrow-right"></i></a>
+
+              </div>
+
+            </div>
+          </div><!-- End post item -->
+
+          <div class="col-xl-4 col-md-6">
+            <div class="post-item position-relative h-100" data-aos="fade-up" data-aos-delay="200">
+
+              <div class="post-img position-relative overflow-hidden">
+                <img src="assets/img/predi/docteur.jpg" class="img-fluid" alt="">
+                <span class="post-date">17 juillet</span>
+              </div>
+
+              <div class="post-content d-flex flex-column">
+
+                <h3 class="post-title">Pourquoi il nous est demandé de prier sans cesse</h3>
+
+                <div class="meta d-flex align-items-center">
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-person"></i> <span class="ps-2">Fr Daniel Dunia</span>
+                  </div>
+                  <span class="px-3 text-black-50">/</span>
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-folder2"></i> <span class="ps-2">Prière</span>
+                  </div>
+                </div>
+
+                <hr>
+
+                <a href="#" class="readmore stretched-link"><span>Lire plus</span><i class="bi bi-arrow-right"></i></a>
+
+              </div>
+
+            </div>
+          </div><!-- End post item -->
+
+          <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="post-item position-relative h-100">
+
+              <div class="post-img position-relative overflow-hidden">
+                <img src="assets/img/predi/pasteur.jpg" class="img-fluid" alt="">
+                <span class="post-date">5 septembre</span>
+              </div>
+
+              <div class="post-content d-flex flex-column">
+
+                <h3 class="post-title">Dieu s'approche au son de la trompete</h3>
+
+                <div class="meta d-flex align-items-center">
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-person"></i> <span class="ps-2">Pst Jaurés Djeke</span>
+                  </div>
+                  <span class="px-3 text-black-50">/</span>
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-folder2"></i> <span class="ps-2">Vie chrétienne</span>
+                  </div>
+                </div>
+
+                <hr>
+
+                <a href="#" class="readmore stretched-link"><span>Lire plus</span><i class="bi bi-arrow-right"></i></a>
+
+              </div>
+
+            </div>
+          </div><!-- End post item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Recent Blog Posts Section -->
+
+     <!-- Imagination: Newsletter simple -->
+    <section id="newsletter" class="section light-background position-relative">
+      <div class="soft-bg"></div>
+      <div class="container" data-aos="fade-up">
+        <div class="row justify-content-center">
+          <div class="col-lg-10 col-xl-8">
+            <div class="newsletter-card text-center">
+              <div class="icon-circle mx-auto mb-3"><i class="bi bi-envelope-paper"></i></div>
+              <h2 class="mb-0">Inscrivez-vous</h2>
+              <div class="accent-divider"></div>
+              <p class="mb-3">Inscrivez-vous pour être informé des prochains cultes, enseignements et événements.</p>
+              <form action="forms/quote.php" method="post" class="php-email-form mt-2">
+                <!-- <div class="input-group mx-auto">
+                  <label for="newsletter-email" class="visually-hidden">Adresse e-mail</label>
+                  <input id="newsletter-email" type="email" name="email" class="form-control" placeholder="Votre e-mail" required>
+                </div> -->
+                <div class="row gy-3 ">
+                  <div class="col-md-6">
+                    <!-- <label for="name">Nom</label> -->
+                    <input type="text" name="name" class="form-control" id="name" placeholder="Nom">
+                  </div>
+                  <div class="col-md-6">
+                    <!-- <label for="name">Post-nom</label> -->
+                    <input type="text" name="name" class="form-control" id="name" placeholder="Post-nom">
+                  </div>
+
+                  <div class="col-md-6">
+                    <!-- <label for="number">Téléphone</label> -->
+                    <input type="number" name="number"  class="form-control" id="number" placeholder="Téléphone">
+                  </div>
+                  <div class="col-md-6">
+                    <!-- <label for="name">Adresse E-mail</label> -->
+                    <input type="text" name="name" class="form-control" id="name" placeholder="Adresse E-mail">
+                  </div>
+                 
+                   <div class="col-md-12">
+                    <button type="submit" class="btn btn-primary w-100">S’abonner</button>
+                   </div>                
+
+                </div>
+              </form>
+              <p class="privacy-note mt-3">Désinscription possible à tout moment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Newsletter -->
+
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-3 col-md-4 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Assemblée de Saints</span>
+          </a>
+          <p class="mt-3">Une communauté chrétienne au cœur de la ville, accueillante et centrée sur Jésus.</p>
+          <div class="social-links d-flex mt-3">
+            <a href="" aria-label="Facebook de l’église" title="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="" aria-label="Instagram de l’église" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="" aria-label="Chaîne YouTube de l’église" title="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 footer-contact">
+          <h4>Nous contacter</h4>
+          <p>12 rue de l’Espérance<br>75000 Paris, France</p>
+          <p class="mt-2"><strong>Téléphone :</strong> <span>+33 1 23 45 67 89</span></p>
+          <p><strong>Email :</strong> <span>contact@assemblee-des-saints.fr</span></p>
+        </div>
+
+        <div class="col-lg-3 col-md-4 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">A propos</a></li>
+            <li><a href="#">Programme</a></li>
+            <li><a href="#">Live Tv</a></li>
+            <li><a href="#">Faire un don</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-4 footer-links">
+          <h4>Horaires</h4>
+          <ul>
+            <li><span>Dimanche</span> — Culte à 10h</li>
+            <li><span>Mardi</span> — Prière 19h30</li>
+            <li><span>Mercredi</span> — Groupes de maison</li>
+            <li><span>Jeudi</span> — Étude biblique</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Assemblée de Saints</strong> <span>Tous droits réservés</span></p>
+      <div class="credits">Développé par <a href="https://gedeonmandjuandja.tech/">Gédéon Mandjuandja</a></div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
